@@ -27,7 +27,7 @@ Otras
 
 Aquí está la última versión:
 
-https://github.com/alfem/tripong/master.zip
+https://github.com/alfem/tripong/archive/master.zip
 
 
 ## Código fuente
