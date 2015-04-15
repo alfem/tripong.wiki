@@ -9,7 +9,7 @@ Cada uno maneja un triángulo como si fuera un jugador de baloncesto. Cuando una
 Conforme el juego avanza, las bolas anteriores obstaculizan el terreno y hacen que marcar sea más complicado.
 ## Screenshots
 ![Splash](https://raw.githubusercontent.com/alfem/tripong/master/images/tripong_intro.png)
-
+![Playing](https://raw.githubusercontent.com/alfem/tripong/master/images/Tripong-playing.png)
 ## Teclas
 
 El Jugador de la derecha usa las teclas del cursor
